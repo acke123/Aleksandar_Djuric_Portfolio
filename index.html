@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+    <title>Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <header class="headerStyle">
+      <ul class="flexHeader style-type: none;">
+        <li><a href="#aboutMe">About me</a></li>
+        <li><a href="#aboutMeExperience">Experience</a></li>
+        <li><a href="#getInTouch">Get In Touch</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <div class="headerImage">
+        <section class="profileStyle">
+          <div class="textContent">
+            <h1>Aleksandar Djuric</h1>
+            <p>
+              Fullstack Web Developer with 4+ years of experience in developing
+              web applications
+            </p>
+          </div>
+          <img src="images/Aleksandar_Djuric_photo.jpg" alt="Profile picture" />
+        </section>
+      </div>
+
+      <section id="aboutMe">
+        <h2>Work experience and education</h2>
+
+        <section class="aboutSection reverse">
+          <div class="aboutText">
+            <h2>About me</h2>
+            <p>
+              Fullstack Web Developer with 4+ years of experience in developing
+              web applications using PHP, Magento 2, and custom frameworks.
+              Experienced in both front-end and back-end development, creating
+              scalable solutions, and optimizing performance. Skilled in
+              databases, MVC architecture, and web services, with additional
+              experience in WordPress development during internship. Currently
+              focusing on Laravel development and ready to apply my skills in
+              new projects using Laravel and related technologies.
+            </p>
+          </div>
+        </section>
+
+        <section class="aboutSection">
+          <div class="aboutText">
+            <h2>Academy of Applied Studies, Kragujevac</h2>
+            <p>Direction: Informatics</p>
+            <p>
+              Completed a 15-day professional internship at Spektrum
+              Kooperativa, where I programmed using HTML, CSS, Bootstrap, and
+              WordPress, and developed my own personal website as a final
+              project
+            </p>
+          </div>
+          <img
+            src="images/department_kg_logo.png"
+            alt="Academy of Applied Studies"
+          />
+        </section>
+
+        <section id="aboutMeExperience" class="aboutSection reverse">
+          <div class="aboutText">
+            <h2>Magento 2 developer</h2>
+            <p>
+              Developed e-commerce solutions for a US client, analyzing
+              requirements, debugging code, optimizing performance, and
+              implementing new features according to Jira ticket assignments.
+            </p>
+          </div>
+          <img src="images/alt_e_solutions.jpg" alt="Alt E solutions" />
+        </section>
+
+        <section class="aboutSection">
+          <div class="aboutText">
+            <h2>Fullstack Web Developer</h2>
+            <p>
+              Generally hired for developing software solutions for intercity
+              and international bus operators, including payment systems, route
+              management, and real-time tracking. Responsibilities included
+              analyzing requirements, designing and implementing features,
+              debugging, optimizing, and supporting system functionality to meet
+              client needs.
+            </p>
+          </div>
+          <img src="images/bus_logic.jpg" alt="bus logic" />
+        </section>
+      </section>
+
+      <section id="getInTouch" class="contactStyle">
+        <h2>Get in touch</h2>
+        <p class="contactMePTag">
+          Contact me directly by email at aleksandar.djuric.197@gmail.com or
+          fill out the contact form.
+        </p>
+
+        <div class="container" style="width: 50%">
+          <form class="col s12">
+            <div class="row">
+              <div class="input-field col s12">
+                <input id="email" type="email" class="validate" />
+                <label for="email">Email</label>
+              </div>
+            </div>
+            <div class="row">
+              <div class="input-field col s12">
+                <input id="phone_number" type="text" class="validate" />
+                <label for="phone_number">Mobile</label>
+              </div>
+            </div>
+            <div class="row">
+              <div class="input-field col s12">
+                <textarea id="message" class="materialize-textarea"></textarea>
+                <label for="message">Message</label>
+              </div>
+            </div>
+            <div class="row">
+              <button
+                type="submit"
+                class="btn-large waves-effect waves-light green col s12"
+              >
+                Submit
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="contactStyle">
+      <div class="redirectImages">
+        <a target="_blank" href="https://github.com/acke123"
+          ><img
+            src="images/github-6980894_1280.png"
+            alt="github"
+            width="30"
+            height="30"
+          />
+        </a>
+        <a
+          target="_blank"
+          href="https://www.linkedin.com/in/aleksandar-djuric-b978971b3/"
+          ><img
+            src="images/LinkedIn_icon.svg.webp"
+            alt="linkedin"
+            width="30"
+            height="30"
+          />
+        </a>
+      </div>
+      <p class="copyright">Copyright Ⓒ Aleksandar Djuric</p>
+    </footer>
+  </body>
+</html>
