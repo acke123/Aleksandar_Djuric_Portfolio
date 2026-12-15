@@ -3,170 +3,542 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet"
+    <title>Aleksandar Djuric</title>
+    <meta
+      name="description"
+      content="Aleksandar Djuric, Full-Stack Web Developer - portfolio, experience and contact"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css"
-    />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
 
-    <title>Portfolio</title>
-    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
   </head>
   <body>
-    <header class="headerStyle">
-      <ul class="flexHeader style-type: none;">
-        <li><a href="#aboutMe">About me</a></li>
-        <li><a href="#aboutMeExperience">Experience</a></li>
-        <li><a href="#getInTouch">Get In Touch</a></li>
-      </ul>
+    <header class="bg-dark">
+      <nav class="navbar navbar-expand-md navbar-dark container">
+        <a class="navbar-brand" href="#">Aleksandar Djuric</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-md-end"
+          id="mainNav"
+        >
+          <ul class="navbar-nav gap-md-4 text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
     </header>
 
     <main>
-      <div class="headerImage">
-        <section class="profileStyle">
-          <div class="textContent">
-            <h1>Aleksandar Djuric</h1>
-            <p>
-              Fullstack Web Developer with 4+ years of experience in developing
-              web applications
-            </p>
+      <section
+        class="hero-section d-flex align-items-center text-white"
+        style="min-height: 90vh"
+      >
+        <div class="container">
+          <div class="row align-items-center">
+            <div
+              class="col-12 col-md-7 order-2 order-md-1 text-center text-md-start"
+            >
+              <h1 class="display-5 fw-bold">Aleksandar Djuric</h1>
+              <p class="lead">
+                Full-Stack Web Developer with 5+ years of experience building
+                web applications in PHP and Laravel
+              </p>
+              <a
+                href="images/Aleksandar-Djuric_resume.pdf"
+                target="_blank"
+                class="btn btn-secondary"
+                ><i class="bi bi-file-earmark-person me-1"></i> View Resume</a
+              >
+            </div>
+            <div
+              class="col-12 col-md-5 order-1 order-md-2 text-center mb-4 mb-md-0"
+            >
+              <img
+                src="images/Aleksandar_Djuric_photo.jpg"
+                alt="Aleksandar Djuric profile picture"
+                class="img-fluid rounded-circle border border-3 border-white w-50 w-md-75"
+              />
+            </div>
           </div>
-          <img src="images/Aleksandar_Djuric_photo.jpg" alt="Profile picture" />
-        </section>
-      </div>
-
-      <section id="aboutMe">
-        <h2>Work experience and education</h2>
-
-        <section class="aboutSection reverse">
-          <div class="aboutText">
-            <h2>About me</h2>
-            <p>
-              Fullstack Web Developer with 4+ years of experience in developing
-              web applications using PHP, Magento 2, and custom frameworks.
-              Experienced in both front-end and back-end development, creating
-              scalable solutions, and optimizing performance. Skilled in
-              databases, MVC architecture, and web services, with additional
-              experience in WordPress development during internship. Currently
-              focusing on Laravel development and ready to apply my skills in
-              new projects using Laravel and related technologies.
-            </p>
-          </div>
-        </section>
-
-        <section class="aboutSection">
-          <div class="aboutText">
-            <h2>Academy of Applied Studies, Kragujevac</h2>
-            <p>Direction: Informatics</p>
-            <p>
-              Completed a 15-day professional internship at Spektrum
-              Kooperativa, where I programmed using HTML, CSS, Bootstrap, and
-              WordPress, and developed my own personal website as a final
-              project
-            </p>
-          </div>
-          <img
-            src="images/department_kg_logo.png"
-            alt="Academy of Applied Studies"
-          />
-        </section>
-
-        <section id="aboutMeExperience" class="aboutSection reverse">
-          <div class="aboutText">
-            <h2>Magento 2 developer</h2>
-            <p>
-              Developed e-commerce solutions for a US client, analyzing
-              requirements, debugging code, optimizing performance, and
-              implementing new features according to Jira ticket assignments.
-            </p>
-          </div>
-          <img src="images/alt_e_solutions.jpg" alt="Alt E solutions" />
-        </section>
-
-        <section class="aboutSection">
-          <div class="aboutText">
-            <h2>Fullstack Web Developer</h2>
-            <p>
-              Generally hired for developing software solutions for intercity
-              and international bus operators, including payment systems, route
-              management, and real-time tracking. Responsibilities included
-              analyzing requirements, designing and implementing features,
-              debugging, optimizing, and supporting system functionality to meet
-              client needs.
-            </p>
-          </div>
-          <img src="images/bus_logic.jpg" alt="bus logic" />
-        </section>
+        </div>
       </section>
 
-      <section id="getInTouch" class="contactStyle">
-        <h2>Get in touch</h2>
-        <p class="contactMePTag">
-          Contact me directly by email at aleksandar.djuric.197@gmail.com or
-          fill out the contact form.
-        </p>
+      <section id="about" class="py-5">
+        <div class="container">
+          <h2 class="text-center mb-4">About me and education</h2>
 
-        <div class="container" style="width: 50%">
-          <form class="col s12">
-            <div class="row">
-              <div class="input-field col s12">
-                <input id="email" type="email" class="validate" />
-                <label for="email">Email</label>
+          <article class="contact-card row align-items-center mb-5">
+            <div class="col-12 col-md-8">
+              <h3><i class="bi bi-file-person-fill me-1"></i>About me</h3>
+              <p class="text-secondary">
+                Full-Stack Web Developer with 5+ years of experience building
+                production web applications in PHP. At Bus Logic I work on
+                real-time transport and payment software for intercity and
+                international bus operators. Before that I worked on Magento 2
+                e-commerce stores for US clients. I work on both backend and
+                frontend, with MVC architecture, MySQL databases, web services,
+                map-based tracking and performance optimization. My focus is
+                Laravel, including REST APIs with OAuth2/JWT authentication and
+                role-based access control. In my daily work I use Claude Code
+                and AI agents to build, test and debug features faster.
+              </p>
+            </div>
+          </article>
+
+          <article
+            class="contact-card row align-items-center mb-5 flex-md-row-reverse"
+          >
+            <div class="col-12 col-md-6">
+              <h3>
+                <i class="bi bi-mortarboard-fill me-2"></i>Academy of Applied
+                Studies, Kragujevac
+              </h3>
+              <h5>
+                <i class="bi bi-calendar-range me-2"></i>10/2016 - 10/2020
+              </h5>
+              <p class="mb-1"><strong>Direction:</strong> Informatics</p>
+              <p class="mb-1">
+                <strong>Degree:</strong> Bachelor's degree in Applied Studies
+              </p>
+              <p class="text-secondary">
+                Completed a 15-day professional internship at Spektrum
+                Kooperativa, where I programmed using HTML, CSS, Bootstrap, and
+                WordPress, and developed my own personal website as a final
+                project.
+              </p>
+            </div>
+            <div class="col-12 col-md-6 text-center mb-4 mb-md-0">
+              <img
+                src="images/department_kg_logo.png"
+                alt="Academy of Applied Studies, Kragujevac"
+                class="img-fluid rounded"
+              />
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="py-5">
+        <div class="container">
+          <p class="text-center mb-0">Explore My</p>
+          <h3 class="text-center mb-5">Skills</h3>
+          <div class="row gy-5">
+            <div class="col-12 col-md-6 text-center">
+              <h3>Programming language</h3>
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <article>
+                  <img class="icon3" src="images/new-php-logo.svg" alt="PHP" />
+                  <div><h3 class="s-text">PHP</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/js.png" alt="JavaScript" />
+                  <div><h3 class="s-text">JavaScript</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/csharp.png" alt="C#" />
+                  <div><h3 class="s-text">C#</h3></div>
+                </article>
               </div>
             </div>
-            <div class="row">
-              <div class="input-field col s12">
-                <input id="phone_number" type="text" class="validate" />
-                <label for="phone_number">Mobile</label>
+            <div class="col-12 col-md-6 text-center">
+              <h3>Backend Development</h3>
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <article>
+                  <img
+                    class="icon3"
+                    src="images/mvc.png"
+                    alt="Custom PHP MVC"
+                  />
+                  <div><h3 class="s-text">Custom MVC</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/laravel.png" alt="Laravel" />
+                  <div><h3 class="s-text">Laravel</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/livewire.svg" alt="Livewire" />
+                  <div><h3 class="s-text">Livewire</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/api.png" alt="REST API" />
+                  <div><h3 class="s-text">REST API</h3></div>
+                </article>
               </div>
             </div>
-            <div class="row">
-              <div class="input-field col s12">
-                <textarea id="message" class="materialize-textarea"></textarea>
-                <label for="message">Message</label>
+            <div class="col-12 col-md-6 text-center">
+              <h3>Frontend Development</h3>
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <article>
+                  <img class="icon3" src="images/html5.png" alt="HTML5" />
+                  <div><h3 class="s-text">HTML5</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/css3.png" alt="CSS3" />
+                  <div><h3 class="s-text">CSS3</h3></div>
+                </article>
+                <article>
+                  <img
+                    class="icon3"
+                    src="images/bootstrap.png"
+                    alt="Bootstrap"
+                  />
+                  <div><h3 class="s-text">Bootstrap</h3></div>
+                </article>
+                <article>
+                  <img
+                    class="icon3"
+                    src="images/Materialize.webp"
+                    alt="Materialize"
+                  />
+                  <div><h3 class="s-text">Materialize</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/jquery.png" alt="JQuery" />
+                  <div><h3 class="s-text">JQuery</h3></div>
+                </article>
+                <article>
+                  <img
+                    class="icon3"
+                    src="images/tailwind-css.png"
+                    alt="Tailwind"
+                  />
+                  <div><h3 class="s-text">Tailwind</h3></div>
+                </article>
               </div>
             </div>
-            <div class="row">
-              <button
-                type="submit"
-                class="btn-large waves-effect waves-light green col s12"
+            <div class="col-12 col-md-6 text-center">
+              <h3>Databases, Tools and Technologies</h3>
+              <div class="d-flex flex-wrap justify-content-center gap-3">
+                <article>
+                  <img class="icon3" src="images/mysql.png" alt="MySQL" />
+                  <div><h3 class="s-text">MySQL</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/redis.svg" alt="Redis" />
+                  <div><h3 class="s-text">Redis</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/linux.png" alt="Linux" />
+                  <div><h3 class="s-text">Linux</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/git.png" alt="Git" />
+                  <div><h3 class="s-text">Git</h3></div>
+                </article>
+                <article>
+                  <img
+                    class="icon3"
+                    src="images/icons8-postman-api-64.png"
+                    alt="Postman"
+                  />
+                  <div><h3 class="s-text">Postman</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/composer.png" alt="Composer" />
+                  <div><h3 class="s-text">Composer</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/docker.png" alt="Docker" />
+                  <div><h3 class="s-text">Docker</h3></div>
+                </article>
+                <article>
+                  <img class="icon3" src="images/cc.png" alt="Claude Code" />
+                  <div><h3 class="s-text">Claude Code</h3></div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="laravel-skills" class="pb-5">
+        <div class="container text-center">
+          <h3 class="mb-3">What I use in Laravel</h3>
+          <div
+            class="d-flex flex-wrap justify-content-center gap-2 col-lg-10 mx-auto"
+          >
+            <span class="badge rounded-pill text-bg-dark fs-6">Eloquent ORM &amp; relationships</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Migrations, factories &amp; seeders</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Resource controllers</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Policies &amp; Gates</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Form Requests &amp; custom Rules</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Custom middleware</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Observers</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Query scopes</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Redis cache</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Repository &amp; service layer</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">File &amp; image upload (Storage)</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Artisan commands</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">HTTP client &amp; external APIs</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Breeze authentication</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Sanctum &amp; JWT (REST API)</span>
+            <span class="badge rounded-pill text-bg-dark fs-6">Livewire components</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="py-5">
+        <div class="container">
+          <h2 class="text-center mb-4">Experience</h2>
+          <article class="contact-card row align-items-center mb-5">
+            <div class="col-12 col-md-6">
+              <h3>Full-Stack Web Developer | Bus Logic</h3>
+              <h5>
+                <i class="bi bi-calendar-range me-2"></i>11/2022 - Present
+              </h5>
+              <ul class="text-secondary">
+                <li>
+                  Develop software and payment systems for big intercity and
+                  international bus operators, including carriers in Belgrade,
+                  Niš, Novi Sad and Subotica, and international carriers like
+                  Litas.
+                </li>
+                <li>
+                  Built real-time route tracking with bus movements shown on
+                  maps, and operational reports.
+                </li>
+                <li>
+                  Made alert notifications for route deviations and delays, and
+                  tools for route planning and scheduling.
+                </li>
+                <li>
+                  Work on features from start to end: requirements analysis,
+                  design, implementation, debugging, performance optimization,
+                  testing and production support.
+                </li>
+                <li>
+                  Use Claude Code and AI agents every day: project instructions,
+                  custom agents, hooks and MCP servers for faster development
+                  and testing.
+                </li>
+                <li>
+                  Received a Letter of Appreciation (12/2023) for my work on the
+                  Belgrade Plus project.
+                </li>
+              </ul>
+              <p class="mb-0">
+                <strong>Stack:</strong> PHP, Laravel, MySQL, JavaScript, jQuery,
+                Git, Linux, Claude Code
+              </p>
+            </div>
+            <div class="col-12 col-md-6 text-center mb-4 mb-md-0">
+              <img
+                src="images/bus_logic.jpg"
+                alt="Bus Logic"
+                class="img-fluid rounded"
+              />
+            </div>
+          </article>
+
+          <article
+            class="contact-card row align-items-center mb-5 flex-md-row-reverse"
+          >
+            <div class="col-12 col-md-6">
+              <h3>Magento 2 Developer | ALT E Solutions</h3>
+              <h5>
+                <i class="bi bi-calendar-range me-2"></i>11/2021 - 10/2022
+              </h5>
+              <ul class="text-secondary">
+                <li>
+                  Developed e-commerce features for Magento 2 stores for a US
+                  client, working from Jira tickets: requirements analysis,
+                  implementation, debugging and performance optimization.
+                </li>
+                <li>
+                  Worked on new features for evereve.com and fixsupply.com.
+                </li>
+                <li>
+                  Gave development support, testing and technical help to
+                  teammates on hp.com, justrightpetfood.com and tfaw.com.
+                </li>
+              </ul>
+              <p class="mb-0">
+                <strong>Stack:</strong> Magento 2, PHP, MySQL, JavaScript, Jira,
+                Git
+              </p>
+            </div>
+            <div class="col-12 col-md-6 text-center mb-4 mb-md-0">
+              <img
+                src="images/alt_e_solutions.jpg"
+                alt="ALT E Solutions"
+                class="img-fluid rounded"
+              />
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-4">My Projects</h2>
+          <div class="row g-4">
+            <div class="col-12 col-md-6">
+              <article class="contact-card h-100 border rounded p-4 bg-white">
+                <h3>SportBlog</h3>
+                <p class="text-secondary">
+                  A blog about sports where users can write posts, add tags, like and
+                  comment. There are three roles: admin, editor and user. Admin can
+                  manage categories and users. This was my final project for the
+                  Laravel course.
+                </p>
+                <p class="mb-3"><strong>Built with:</strong> Laravel 12, MySQL, Redis, Bootstrap</p>
+                <a href="https://github.com/acke123/LaravelSportBlog" target="_blank" rel="noopener">GitHub repository</a>
+              </article>
+            </div>
+            <div class="col-12 col-md-6">
+              <article class="contact-card h-100 border rounded p-4 bg-white">
+                <h3>MovieShelf</h3>
+                <p class="text-secondary">
+                  An app for searching movies. You can see details for every movie,
+                  save movies to a watch later list and leave a comment. Movie data
+                  comes from the TMDB API.
+                </p>
+                <p class="mb-3"><strong>Built with:</strong> Laravel 12, Livewire 4, MySQL, Bootstrap</p>
+                <a href="https://github.com/acke123/LivewireMovieShelf" target="_blank" rel="noopener">GitHub repository</a>
+              </article>
+            </div>
+            <div class="col-12 col-md-6">
+              <article class="contact-card h-100 border rounded p-4 bg-white">
+                <h3>Laravel Posts</h3>
+                <p class="text-secondary">
+                  A simple blog where I made login and registration myself, without a
+                  starter kit. Users have roles, and posts can be searched by title,
+                  text or author and filtered by date.
+                </p>
+                <p class="mb-3"><strong>Built with:</strong> Laravel 12, MySQL, Blade</p>
+                <a href="https://github.com/acke123/Laravel-posts" target="_blank" rel="noopener">GitHub repository</a>
+              </article>
+            </div>
+            <div class="col-12 col-md-6">
+              <article class="contact-card h-100 border rounded p-4 bg-white">
+                <h3>Shipments</h3>
+                <p class="text-secondary">
+                  An app for managing shipments with three roles: admin, client and
+                  trucker. Clients create shipments and can see only their own, admin
+                  gives them to truckers. You can upload documents and images for
+                  every shipment.
+                </p>
+                <p class="mb-3"><strong>Built with:</strong> Laravel 12, Livewire 4, MySQL, Redis</p>
+                <a href="https://github.com/acke123/ShipmentsProject" target="_blank" rel="noopener">GitHub repository</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="text-bg-dark py-5">
+        <div class="container text-center">
+          <p class="text-center">Get in Touch</p>
+          <h2 class="mb-3">Contact Me</h2>
+          <div class="row g-4 col-md-8 mx-auto">
+            <div class="col-12 col-md-6">
+              <a
+                href="mailto:aleksandar.djuric.197@gmail.com"
+                class="contact-card card shadow border-0 p-4 d-flex flex-row align-items-center gap-3 text-decoration-none text-dark"
               >
-                Submit
-              </button>
+                <i class="bi bi-envelope-fill fs-3"></i>
+                <span>aleksandar.djuric.197@gmail.com</span>
+              </a>
             </div>
-          </form>
+            <div class="col-12 col-md-6">
+              <a
+                href="https://www.linkedin.com/in/aleksandar-djuric-b978971b3/"
+                target="_blank"
+                class="contact-card card shadow border-0 p-4 d-flex flex-row align-items-center gap-3 text-decoration-none text-dark"
+              >
+                <i class="bi bi-linkedin fs-3"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <a
+                href="https://github.com/acke123"
+                target="_blank"
+                class="contact-card card shadow border-0 p-4 d-flex flex-row align-items-center gap-3 text-decoration-none text-dark"
+              >
+                <i class="bi bi-github fs-3"></i>
+                <span>Github</span>
+              </a>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <a
+                href="https://wa.me/381617526422"
+                target="_blank"
+                class="contact-card card shadow border-0 p-4 d-flex flex-row align-items-center gap-3 text-decoration-none text-dark"
+              >
+                <i class="bi bi-whatsapp fs-3"></i>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="contactStyle">
-      <div class="redirectImages">
-        <a target="_blank" href="https://github.com/acke123"
-          ><img
-            src="images/github-6980894_1280.png"
-            alt="github"
-            width="30"
-            height="30"
-          />
-        </a>
-        <a
-          target="_blank"
-          href="https://www.linkedin.com/in/aleksandar-djuric-b978971b3/"
-          ><img
-            src="images/LinkedIn_icon.svg.webp"
-            alt="linkedin"
-            width="30"
-            height="30"
-          />
-        </a>
+    <footer class="bg-black text-white text-center py-4">
+      <nav class="navbar-expand-md bg-black text-light">
+        <ul
+          class="navbar-nav nav gap-md-4 justify-content-center fs-5 gap-md-5"
+        >
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#experience">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+      <hr />
+      <div class="container">
+        <p class="mb-0 text-secondary">Copyright &copy; Aleksandar Djuric</p>
       </div>
-      <p class="copyright">Copyright Ⓒ Aleksandar Djuric</p>
     </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>

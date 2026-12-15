@@ -1,0 +1,24 @@
+* {
+  scroll-behavior: smooth;
+}
+
+.hero-section {
+  background-image: url("../images/1392027-large-dark-background-images-1920x1200-for-meizu.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.icon3 {
+  cursor: pointer;
+  height: 3.5rem;
+}
+
+.contact-card {
+  transition: transform 0.3s;
+}
+
+.contact-card:hover {
+  transform: scale(1.05);
+}
